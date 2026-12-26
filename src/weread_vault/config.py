@@ -10,7 +10,7 @@ DEFAULT_PORT = 8765
 GATEWAY_URL = "https://i.weread.qq.com/api/agent/gateway"
 # Fallback used when the vendored official Skill is not available (e.g. installed from a wheel).
 # scripts/update-official-skill.sh rewrites this line after bumping the submodule.
-SKILL_VERSION_FALLBACK = "1.0.5"
+SKILL_VERSION_FALLBACK = "1.0.7"
 OFFICIAL_SKILL_MD = Path(__file__).resolve().parents[2] / "vendor" / "tencent-weread-skill" / "skills" / "SKILL.md"
 
 
